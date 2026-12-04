@@ -149,7 +149,10 @@ function halDetail(id) {
       <span class="badge">${esc(b.kategori)}</span>
       <h1>${esc(b.judul)}</h1>
       <span class="tgl">${formatTanggal(b.tanggal)} · Admin</span>
-      <img class="hero-img" src="${esc(b.gambar)}" alt="">
+      <figure>
+        <img class="hero-img" src="${esc(b.gambar)}" alt="${esc(b.keteranganFoto || b.judul)}">
+        <figcaption>${esc(b.keteranganFoto || b.judul)}</figcaption>
+      </figure>
       <div class="konten">${b.isi.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="bagikan" style="margin-top:20px">
         <b style="margin-right:8px">Bagikan:</b>

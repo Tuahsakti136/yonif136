@@ -141,6 +141,9 @@ section { padding: 48px 0; }
 .detail { background: var(--putih); border-radius: var(--radius); padding: 28px; }
 .detail h1 { font-size: 32px; line-height: 1.25; color: var(--hijau); margin: 10px 0; }
 .detail .hero-img { border-radius: var(--radius); margin: 18px 0; width: 100%; }
+.detail figure { margin: 18px 0 20px; }
+.detail figure .hero-img { margin: 0; }
+.detail figcaption { font-size: 13.5px; font-style: italic; color: #7a7f70; margin-top: 8px; line-height: 1.5; }
 .detail .konten p { margin-bottom: 16px; font-size: 17px; }
 .bagikan a { display: inline-block; padding: 7px 14px; margin-right: 6px; border-radius: 6px; background: var(--hijau); color: #fff; font-size: 13px; }
 .breadcrumb { font-size: 13px; color: var(--abu); margin-bottom: 18px; }

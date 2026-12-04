@@ -35,6 +35,7 @@ collections:
                 default: Kegiatan
               - { name: tanggal, label: Tanggal, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
               - { name: gambar, label: Foto, widget: image }
+              - { name: keteranganFoto, label: "Keterangan foto (tulisan kecil di bawah foto; kosongkan = pakai judul)", widget: string, required: false }
               - { name: ringkasan, label: Ringkasan (1-2 kalimat), widget: text }
               - { name: isi, label: Isi berita (pisahkan paragraf dengan baris kosong), widget: text }
 
