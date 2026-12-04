@@ -22,6 +22,8 @@ h1, h2, h3, .font-judul { font-family: "Oswald", sans-serif; letter-spacing: .3p
 /* Topbar */
 .topbar { background: #1c2512; color: #cfd3c4; font-size: 13px; }
 .topbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 16px; flex-wrap: wrap; }
+.topbar .waktu { display: flex; align-items: center; gap: 10px; }
+.topbar .jam { font-variant-numeric: tabular-nums; color: var(--emas-2); font-weight: 600; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.2); }
 .topbar .sos { display: flex; gap: 6px; }
 .topbar .sos a { width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; background: rgba(255,255,255,.08); transition: .2s; }
 .topbar .sos a:hover { background: var(--emas); color: var(--hijau); }
@@ -201,4 +203,5 @@ footer a:hover { color: var(--emas-2); }
   .detail { padding: 18px; }
   .detail h1 { font-size: 24px; }
   .topbar .tanggal { display: none; }
+  .topbar .jam { border: 0; padding-left: 0; }
 }

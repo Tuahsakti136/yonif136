@@ -19,6 +19,18 @@ function pasangLatarHeader() {
   }
 }
 
+// Tanggal & jam berjalan di bar atas, selalu waktu Batam (WIB).
+function jalankanJam() {
+  const zona = { timeZone: "Asia/Jakarta" };
+  const tick = () => {
+    const now = new Date();
+    $("#hariIni").textContent = now.toLocaleDateString("id-ID", { ...zona, weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    $("#jam").textContent = now.toLocaleTimeString("id-ID", { ...zona, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).replace(/\./g, ":") + " WIB";
+  };
+  tick();
+  setInterval(tick, 1000);
+}
+
 function isiBagianTetap() {
 pasangLatarHeader();
 $("#namaSitus").textContent = SITE.nama;
@@ -29,7 +41,7 @@ $("#mottoFooter").textContent = SITE.motto;
 $("#alamatFooter").textContent = SITE.alamat;
 $("#kontakFooter").innerHTML = `Telp: ${esc(SITE.telepon)}<br>Email: ${esc(SITE.email)}`;
 $("#tahun").textContent = new Date().getFullYear();
-$("#hariIni").textContent = new Date().toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+jalankanJam();
 const sos = Object.entries(SITE.sosmed || {}).filter(([k, u]) => u && IKON[k]);
 const ikonSos = ([k, u]) => `<a class="ik-${k}" href="${esc(u)}" target="_blank" rel="noopener" title="${IKON[k]}" aria-label="${IKON[k]}"><i class="fa-brands fa-${k === "x" ? "x-twitter" : k}"></i></a>`;
 $("#sosmedAtas").innerHTML = sos.map(ikonSos).join("");
