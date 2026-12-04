@@ -1,0 +1,67 @@
+{
+  "pengantar": "YONIF 136/TUAH SAKTI merupakan batalyon infanteri teritorial di wilayah perbatasan Selat Malaka dan Laut Natuna Utara, dengan kemampuan bertempur di darat maupun laut.",
+  "visi": "Melaksanakan pembinaan satuan sehingga terwujud Yonif 136/Tuah Sakti yang solid, profesional, modern, adaptif, tangguh, berwawasan kebangsaan dan dicintai rakyat serta mampu menjaga kedaulatan NKRI khususnya di wilayah Kepulauan Riau.",
+  "misi": [
+    { "teks": "Membentuk mental kejuangan prajurit yang tangguh dalam menghadapi setiap pelaksanaan tugas." },
+    { "teks": "Memelihara dan meningkatkan kemampuan fisik, teknik dan taktik bertempur prajurit di segala medan dan cuaca." },
+    { "teks": "Melatihkan keterampilan teknik dan taktik kemiliteran sesuai dinamika di daerah penugasan." },
+    { "teks": "Memperkuat kemanunggalan TNI dan rakyat baik di lingkungan satuan maupun di daerah operasi." }
+  ],
+  "sejarah": [
+    { "tahun": "2004", "teks": "Dibentuk pada 29 November 2004 dengan nama Batalyon Infanteri 134/Tuah Sakti, menyusul berdirinya Provinsi Kepulauan Riau. Tunggul batalyon diserahkan Kasad Jenderal TNI Ryamizard Ryacudu pada 20 Desember 2004." },
+    { "tahun": "2015", "teks": "Menjalani latihan kualifikasi Raider di Pusdiklatpassus Batujajar dan dilantik sebagai pasukan Raider pada 5 Maret 2015 di Cilacap." },
+    { "tahun": "2016", "teks": "Berganti nama menjadi Batalyon Infanteri Raider Khusus 136/Tuah Sakti (24 Februari 2016)." },
+    { "tahun": "2023", "teks": "Berganti nama menjadi Yonif 136/Tuah Sakti." },
+    { "tahun": "2025", "teks": "Organisasi diubah menjadi Yonif Khusus (Februari) dan kodal beralih dari Kodam I/Bukit Barisan ke Kodam XIX/Tuanku Tambusai (29 Agustus)." },
+    { "tahun": "2026", "teks": "Kodal beralih ke Kodam XXV/Sultan Mahmud Riayat Syah (17 Oktober 2026)." }
+  ],
+  "fakta": [
+    { "label": "Dibentuk", "nilai": "29 November 2004" },
+    { "label": "Cabang", "nilai": "Infanteri" },
+    { "label": "Tipe", "nilai": "Satuan Tempur" },
+    { "label": "Peran", "nilai": "Prajurit Kepulauan" },
+    { "label": "Bagian dari", "nilai": "Kodam XXV/Sultan Mahmud Riayat Syah" },
+    { "label": "Markas", "nilai": "Batam, Kepulauan Riau" },
+    { "label": "Julukan", "nilai": "Ksatria Hang Tuah" },
+    { "label": "Baret", "nilai": "Hijau Lumut" },
+    { "label": "Maskot", "nilai": "Keris Melayu Hang Tuah" }
+  ],
+  "operasi": [
+    { "tahun": "2019", "nama": "Satgas Pam Rahwan Maluku", "keterangan": "500 personel, dipimpin Letkol Inf Hasbul Hayiek Lubis" },
+    { "tahun": "2022–2023", "nama": "Satgas Satuan Organik Papua Barat & Papua Barat Daya", "keterangan": "400 personel, dipimpin Letkol Inf Andi Ariyanto, S.I.P." },
+    { "tahun": "2026–2027", "nama": "Satgas Pamtas RI–PNG Sektor Puncak Jaya, Papua Tengah", "keterangan": "450 personel, dipimpin Letkol Inf Yudi Satria Prabowo, S.H., M.I.P." }
+  ],
+  "pejabat": [
+    { "jabatan": "Danyon", "nama": "Letkol Inf Yudi Satria Prabowo, S.H., M.I.P." },
+    { "jabatan": "Wadanyon", "nama": "Mayor Inf Erwin Nugraha, S.T.Han., M.I.P." },
+    { "jabatan": "Pasi Intel", "nama": "Kapten Inf Dwi Ramadhan Damanik, S.Tr.Han" },
+    { "jabatan": "Pasi Ops", "nama": "-" },
+    { "jabatan": "Pasi Pers", "nama": "-" },
+    { "jabatan": "Pasi Log", "nama": "-" },
+    { "jabatan": "Dankima (Macan)", "nama": "Kapten Inf Sumarlin" },
+    { "jabatan": "Dankipan A (Elang)", "nama": "Kapten Inf Akhmad Sultoni Yahya, S.Tr.(Han)" },
+    { "jabatan": "Dankipan B (Badak)", "nama": "-" },
+    { "jabatan": "Dankipan C (Singa)", "nama": "Kapten Inf Dwi Luhur Setiawan Putra, S.Tr.(Han)" },
+    { "jabatan": "Dankibant (Banteng)", "nama": "Kapten Inf Bentar Yoga Pratama, S.Tr.(Han)" }
+  ],
+  "komandan": [
+    { "nama": "Mayor Inf Joko Purwo Putranto", "periode": "2004–2006" },
+    { "nama": "Letkol Inf Septinus Eduard Ginting", "periode": "2006–2007" },
+    { "nama": "Letkol Inf Herianto Syahputra, S.Ip., M.Si.", "periode": "2007–2009" },
+    { "nama": "Letkol Inf Jimmy Watuseke", "periode": "2009–2011" },
+    { "nama": "Letkol Inf Puguh Binawanto", "periode": "2011–2012" },
+    { "nama": "Letkol Inf Hendra Heryana", "periode": "2012–2013" },
+    { "nama": "Mayor Inf Persada Alam", "periode": "2012–2013" },
+    { "nama": "Mayor Inf Abdul Razak Rangkuti", "periode": "2013–2014" },
+    { "nama": "Mayor Inf Johan Antony Pandapotan Marpaung", "periode": "2014–2015" },
+    { "nama": "Letkol Inf Ucu Yustiana, S.I.P", "periode": "2015–2016" },
+    { "nama": "Letkol Inf Tommy Anderson, MPICT.", "periode": "2016" },
+    { "nama": "Letkol Inf Santoso", "periode": "2016–2018" },
+    { "nama": "Letkol Inf Hasbul Hasyiek Lubis", "periode": "2018–2020" },
+    { "nama": "Letkol Inf Dodiek Wardoyo, S.AP., M.I.Pol.", "periode": "2020–2021" },
+    { "nama": "Letkol Inf Andi Ariyanto, S.I.P", "periode": "2021–2023" },
+    { "nama": "Letkol Inf Gede Agus Dian Pringgana, S.Sos., M.M.A.S., M.Han.", "periode": "2023–2024" },
+    { "nama": "Letkol Inf Bayu Hanuranto Wicaksono, S.Hub.Int., M.H.I.", "periode": "2024–2025" },
+    { "nama": "Letkol Inf Yudi Satria Prabowo, S.H., M.I.P.", "periode": "2025–sekarang" }
+  ]
+}
