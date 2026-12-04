@@ -2,7 +2,23 @@
 const $ = s => document.querySelector(s);
 const IKON = { instagram: "Instagram", youtube: "YouTube", facebook: "Facebook", x: "X", tiktok: "TikTok", whatsapp: "WhatsApp Channel" };
 
+// Gambar latar header (samar) dari admin; lebih dari satu gambar akan berganti perlahan.
+function pasangLatarHeader() {
+  const list = (SITE.headerGambar || []).map(g => g && (g.gambar || g)).filter(Boolean);
+  if (!list.length) return;
+  const latar = document.createElement("div");
+  latar.className = "header-latar";
+  latar.innerHTML = list.map((g, i) => `<img src="${esc(rapikanGambar(g))}" alt="" class="${i === 0 ? "on" : ""}">`).join("");
+  $("header.utama").prepend(latar);
+  if (list.length > 1) {
+    let i = 0;
+    const imgs = latar.querySelectorAll("img");
+    setInterval(() => { imgs[i].classList.remove("on"); i = (i + 1) % imgs.length; imgs[i].classList.add("on"); }, 6000);
+  }
+}
+
 function isiBagianTetap() {
+pasangLatarHeader();
 $("#namaSitus").textContent = SITE.nama;
 $("#taglineSitus").textContent = SITE.tagline;
 $("#namaFooter").textContent = SITE.nama;

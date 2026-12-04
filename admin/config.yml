@@ -118,6 +118,12 @@ collections:
           - { name: nama, label: Nama Satuan, widget: string }
           - { name: tagline, label: Tulisan di bawah nama, widget: string }
           - { name: motto, label: Motto, widget: string }
+          - name: headerGambar
+            label: "Gambar latar header (tampil samar; lebih dari 1 = berganti otomatis)"
+            label_singular: Gambar
+            widget: list
+            required: false
+            fields: [{ name: gambar, label: Gambar, widget: image }]
           - { name: alamat, label: Alamat, widget: text }
           - { name: telepon, label: Telepon, widget: string }
           - { name: email, label: Email, widget: string }
