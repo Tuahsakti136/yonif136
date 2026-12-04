@@ -8,9 +8,9 @@ function pasangLatarHeader() {
   if (!list.length) return;
   const latar = document.createElement("div");
   latar.className = "header-latar";
-  // Di situs online, gambar dikecilkan otomatis oleh Netlify supaya cepat dimuat.
-  const kecil = g => /^https?:/.test(g) || location.hostname === "localhost" ? g : `/.netlify/images?url=/${encodeURI(g)}&w=1600&h=400&fit=cover&q=55`;
-  latar.innerHTML = list.map((g, i) => `<img src="${esc(kecil(rapikanGambar(g)))}" alt="" class="${i === 0 ? "on" : ""}">`).join("");
+  // Versi kecil gambar dibuat otomatis saat situs diterbitkan (folder kecil/); kalau belum ada, pakai gambar asli.
+  const kecil = g => /^https?:/.test(g) ? g : `kecil/hdr-${g.split("/").pop().replace(/\.[^.]+$/, "")}.jpg`;
+  latar.innerHTML = list.map((g, i) => { const asli = rapikanGambar(g); return `<img src="${esc(kecil(asli))}" onerror="this.onerror=null;this.src='${esc(asli)}'" alt="" class="${i === 0 ? "on" : ""}">`; }).join("");
   $("header.utama").prepend(latar);
   if (list.length > 1) {
     let i = 0;
