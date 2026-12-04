@@ -129,6 +129,7 @@ collections:
               - { name: facebook, label: Facebook, widget: string, required: false }
               - { name: x, label: X (Twitter), widget: string, required: false }
               - { name: tiktok, label: TikTok, widget: string, required: false }
+              - { name: whatsapp, label: WhatsApp Channel, widget: string, required: false }
       - name: dokumen
         label: Dokumen Informasi Publik
         file: konten/dokumen.json

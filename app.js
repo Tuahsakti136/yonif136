@@ -1,6 +1,6 @@
 // ====== Isi bagian tetap (header/footer) dari konfigurasi ======
 const $ = s => document.querySelector(s);
-const IKON = { instagram: "Instagram", youtube: "YouTube", facebook: "Facebook", x: "X", tiktok: "TikTok" };
+const IKON = { instagram: "Instagram", youtube: "YouTube", facebook: "Facebook", x: "X", tiktok: "TikTok", whatsapp: "WhatsApp Channel" };
 
 function isiBagianTetap() {
 $("#namaSitus").textContent = SITE.nama;
