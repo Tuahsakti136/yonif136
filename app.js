@@ -185,7 +185,7 @@ function halProfil() {
     <div class="detail" style="margin-top:24px">
       <h2 style="color:var(--hijau);margin-bottom:14px">Struktur Organisasi</h2>
       <div class="grid-pintas" style="color:#fff">
-        ${L("pejabat").map(p => `<div class="pintas" style="background:var(--hijau)"><div class="ikon">👤</div><b>${esc(p.jabatan)}</b><small>${esc(p.nama)}</small></div>`).join("")}
+        ${L("pejabat").map(p => `<div class="pintas" style="background:var(--hijau)">${p.foto ? `<img class="foto-pejabat" src="${esc(rapikanGambar(p.foto))}" alt="${esc(p.nama)}" loading="lazy" onclick="zoom(this.src)">` : `<div class="ikon">👤</div>`}<b>${esc(p.jabatan)}</b><small>${esc(p.nama)}</small></div>`).join("")}
       </div>
     </div>
     <div class="detail" style="margin-top:24px">
