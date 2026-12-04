@@ -1,0 +1,5 @@
+# Link berita /berita/<id> dibuka sebagai halaman situs biasa.
+[[redirects]]
+  from = "/berita/*"
+  to = "/index.html"
+  status = 200

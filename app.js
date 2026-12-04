@@ -137,7 +137,11 @@ function halDetail(id) {
   const b = BERITA.find(x => String(x.id) === id);
   if (!b) return `<div class="kosong">Berita tidak ditemukan. <a href="#/berita">Kembali</a></div>`;
   const terkait = BERITA.filter(x => x.kategori === b.kategori && x.id !== b.id).slice(0, 3);
-  const url = encodeURIComponent(location.href);
+  // Link khusus berita (/berita/id) — saat dibagikan, WhatsApp/Facebook menampilkan foto & ringkasan berita ini.
+  const linkBerita = `${location.origin}/berita/${encodeURIComponent(b.id)}`;
+  if (location.pathname !== `/berita/${encodeURIComponent(b.id)}`) history.replaceState(null, "", linkBerita);
+  document.title = `${b.judul} - Yonif 136/Tuah Sakti`;
+  const url = encodeURIComponent(linkBerita);
   return `
   <section><div class="wrap layout">
     <article class="detail">
@@ -149,7 +153,7 @@ function halDetail(id) {
       <div class="konten">${b.isi.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="bagikan" style="margin-top:20px">
         <b style="margin-right:8px">Bagikan:</b>
-        <a href="https://wa.me/?text=${url}" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://wa.me/?text=${encodeURIComponent(b.judul + "\n" + linkBerita)}" target="_blank" rel="noopener">WhatsApp</a>
         <a href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener">Facebook</a>
         <a href="https://x.com/intent/post?url=${url}" target="_blank" rel="noopener">X</a>
       </div>
@@ -253,7 +257,14 @@ function halKontak() {
 
 // ====== Router (hash) ======
 function render() {
-  const [path, qs] = location.hash.replace(/^#\/?/, "").split("?");
+  // Alamat /berita/id (dari link yang dibagikan) dibaca sebagai halaman detail berita.
+  const m = location.pathname.match(/^\/berita\/([^/]+)\/?$/);
+  let hash = location.hash;
+  if (hash && location.pathname !== "/") history.replaceState(null, "", "/" + hash);
+  else if (!hash && m) hash = "#/berita/" + decodeURIComponent(m[1]);
+  else if (!hash && location.pathname !== "/") history.replaceState(null, "", "/");
+  document.title = "Yonif 136/Tuah Sakti";
+  const [path, qs] = hash.replace(/^#\/?/, "").split("?");
   const params = new URLSearchParams(qs || "");
   const [seg, id] = path.split("/");
   clearInterval(window._timer);
