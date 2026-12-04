@@ -13,8 +13,9 @@ $("#kontakFooter").innerHTML = `Telp: ${esc(SITE.telepon)}<br>Email: ${esc(SITE.
 $("#tahun").textContent = new Date().getFullYear();
 $("#hariIni").textContent = new Date().toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 const sos = Object.entries(SITE.sosmed || {}).filter(([k, u]) => u && IKON[k]);
-$("#sosmedAtas").innerHTML = sos.map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${IKON[k]}</a>`).join("");
-$("#sosmedFooter").innerHTML = sos.map(([k, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${IKON[k]}</a></li>`).join("");
+const ikonSos = ([k, u]) => `<a class="ik-${k}" href="${esc(u)}" target="_blank" rel="noopener" title="${IKON[k]}" aria-label="${IKON[k]}"><i class="fa-brands fa-${k === "x" ? "x-twitter" : k}"></i></a>`;
+$("#sosmedAtas").innerHTML = sos.map(ikonSos).join("");
+$("#sosmedFooter").innerHTML = sos.map(ikonSos).join("");
 $("#katFooter").innerHTML = KATEGORI.map(k => `<li><a href="#/berita?kategori=${encodeURIComponent(k)}">${k}</a></li>`).join("");
 $("#tickerIsi").innerHTML = BERITA.slice(0, 5).map(b => `<a href="#/berita/${b.id}">◆ ${esc(b.judul)}</a>`).join("");
 }
