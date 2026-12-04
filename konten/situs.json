@@ -4,7 +4,13 @@
   "motto": "SETIA, DISIPLIN, GAGAH BERANI",
   "headerGambar": [
     {
-      "gambar": "/img/bg1.jpg"
+      "gambar": "/img/bg2.jpg"
+    },
+    {
+      "gambar": "/img/bg3.jpg"
+    },
+    {
+      "gambar": "/img/bg4.jpg"
     }
   ],
   "alamat": "Jl. Transbarelang KM 5, Kel. Tembesi, Kec. Sagulung, Kota Batam, Prov. Kepulauan Riau",
