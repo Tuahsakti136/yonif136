@@ -105,6 +105,7 @@ collections:
             fields:
               - { name: nama, label: Nama & Pangkat, widget: string }
               - { name: periode, label: Periode, widget: string }
+              - { name: foto, label: Foto (opsional), widget: image, required: false }
 
   - name: pengaturan
     label: Kontak & Pengaturan
