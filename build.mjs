@@ -29,7 +29,9 @@ await fs.writeFile(path.join(OUT, ".nojekyll"), "");
 async function kecilkan(g, awalan, w, h, q) {
   const src = String(g || "").replace(/^\/+/, "");
   if (!src || /^https?:/.test(src)) return null;
-  const tujuan = `kecil/${awalan}-${path.basename(src).replace(/\.[^.]+$/, "")}.jpg`;
+  const nama = path.basename(src).replace(/\.[^.]+$/, "");
+  // nama file og dibuat tanpa spasi/karakter aneh supaya alamat fotonya terbaca WhatsApp
+  const tujuan = `kecil/${awalan}-${awalan === "og" ? slug(nama) || "foto" : nama}.jpg`;
   try {
     await sharp(src).rotate().resize(w, h, { fit: "cover" }).jpeg({ quality: q, mozjpeg: true }).toFile(path.join(OUT, tujuan));
     return tujuan;
@@ -67,7 +69,8 @@ for (const b of berita) {
   const hal = html
     .replace(/<!--og-->[\s\S]*?<!--\/og-->/, meta)
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(b.judul)} - Yonif 136/Tuah Sakti</title>`);
-  await fs.mkdir(path.join(OUT, "berita", id), { recursive: true });
-  await fs.writeFile(path.join(OUT, "berita", id, "index.html"), hal);
+  // berita/<id>.html → GitHub langsung melayani /berita/<id> tanpa dibelokkan (WhatsApp tidak mau mengikuti belokan)
+  await fs.mkdir(path.join(OUT, "berita"), { recursive: true });
+  await fs.writeFile(path.join(OUT, "berita", `${id}.html`), hal);
 }
 console.log(`Selesai: ${berita.length} halaman berita, domain ${domain}`);
