@@ -135,6 +135,9 @@ section { padding: 48px 0; }
 .grid-video { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
 .video iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: var(--radius); }
 .video p { font-weight: 600; margin-top: 8px; }
+.video.ig iframe { aspect-ratio: auto; height: 560px; background: #fff; border: 1px solid #ddd; }
+.video .buka-ig { display: inline-block; margin-top: 4px; font-size: 13px; color: #c13584; font-weight: 600; }
+.video .buka-ig:hover { text-decoration: underline; }
 
 /* Galeri */
 .grid-galeri { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }

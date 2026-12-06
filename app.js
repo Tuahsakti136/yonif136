@@ -139,7 +139,17 @@ function halBeranda() {
   </div></section>`;
 }
 
-const videoItem = v => `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtubeId)}" title="${esc(v.judul)}" allowfullscreen loading="lazy"></iframe><p>${esc(v.judul)}</p></div>`;
+const kodeIG = u => {
+  const m = String(u || "").match(/instagram\.com\/(?:[^/?#]+\/)?(reels?|p|tv)\/([A-Za-z0-9_-]+)/);
+  return m ? { jenis: m[1] === "reels" ? "reel" : m[1], kode: m[2] } : null;
+};
+const videoItem = v => {
+  const judul = esc(v.judul);
+  if (v.youtubeId) return `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtubeId)}" title="${judul}" allowfullscreen loading="lazy"></iframe><p>${judul}</p></div>`;
+  const ig = kodeIG(v.instagram);
+  if (ig) return `<div class="video ig"><iframe src="https://www.instagram.com/${ig.jenis}/${ig.kode}/embed" title="${judul}" allowfullscreen loading="lazy" scrolling="no"></iframe><p>${judul}</p><a class="buka-ig" href="https://www.instagram.com/${ig.jenis}/${ig.kode}/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Buka di Instagram</a></div>`;
+  return "";
+};
 
 function halDaftarBerita(params) {
   const kat = params.get("kategori");

@@ -43,7 +43,7 @@ collections:
     label: Video
     files:
       - name: daftar-video
-        label: Daftar Video YouTube
+        label: Daftar Video (YouTube dan Instagram)
         file: konten/video.json
         fields:
           - name: video
@@ -54,7 +54,8 @@ collections:
             add_to_top: true
             fields:
               - { name: judul, label: Judul, widget: string }
-              - { name: youtubeId, label: "Kode video YouTube (11 huruf setelah watch?v=)", widget: string }
+              - { name: youtubeId, label: "Video YouTube: kode video (11 huruf setelah watch?v=). Kosongkan jika video Instagram", widget: string, required: false }
+              - { name: instagram, label: "Video Instagram: tempel link Reel/Post (dari Instagram: titik tiga > Salin link). Kosongkan jika video YouTube", widget: string, required: false }
 
   - name: profil
     label: Profil Satuan
