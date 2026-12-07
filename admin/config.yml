@@ -97,7 +97,7 @@ collections:
             widget: list
             summary: "{{fields.jabatan}}: {{fields.nama}}"
             fields:
-              - { name: jabatan, label: Jabatan, widget: string }
+              - { name: jabatan, label: "Jabatan (susunan di situs mengikuti kata awal: Danyon di atas, lalu Wadan, lalu Pasi, lalu Danki/Dankipan/lainnya)", widget: string }
               - { name: nama, label: Nama & Pangkat, widget: string }
               - { name: foto, label: Foto (opsional), widget: image, required: false }
           - name: komandan

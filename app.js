@@ -206,11 +206,42 @@ function halDetail(id) {
   </div></section>`;
 }
 
+// Susunan pejabat bertingkat: 1 Danyon, 2 Wadan, 3 Pasi, 4 Danki (dibaca otomatis dari kata awal jabatan).
+const tingkatPejabat = j => {
+  j = String(j || "").toLowerCase().trim();
+  if (/^danyon/.test(j)) return 1;
+  if (/^wadan/.test(j)) return 2;
+  if (/^(pasi|kasi|kaur)/.test(j)) return 3;
+  return 4;
+};
+const kartuPejabat = p => `<div class="pj">${p.foto
+  ? `<img class="pj-foto" src="${esc(rapikanGambar(p.foto))}" alt="${esc(p.nama)}" loading="lazy" onclick="zoom(this.src)">`
+  : `<div class="pj-foto kosong">👤</div>`}<b>${esc(p.nama)}</b><small>${esc(p.jabatan)}</small></div>`;
+function strukturPejabat(daftar) {
+  const ukuran = { 1: "besar", 2: "sedang", 3: "kecil", 4: "kecil" };
+  return [1, 2, 3, 4].map(t => {
+    const l = daftar.filter(p => tingkatPejabat(p.jabatan) === t);
+    return l.length ? `<div class="pj-baris ${ukuran[t]}">${l.map(kartuPejabat).join("")}</div>` : "";
+  }).join("");
+}
+// Pindah ke bagian halaman Profil (Sejarah, Visi & Misi, Struktur, Komandan).
+function keBagianProfil(id, cepat) {
+  const el = id && document.getElementById("profil-" + id);
+  if (el) el.scrollIntoView({ behavior: cepat ? "auto" : "smooth", block: "start" });
+  else scrollTo({ top: 0 });
+}
+
 function halProfil() {
   const P = PROFIL, L = k => P[k] || [];
   return `${judulHalaman("Profil")}
-  <section><div class="wrap">
-    <div class="detail" style="margin-bottom:24px">
+  <section><div class="wrap" id="bagian-profil">
+    <div class="sub-profil">
+      <a href="#/profil/sejarah">Sejarah</a>
+      <a href="#/profil/visi-misi">Visi &amp; Misi</a>
+      <a href="#/profil/struktur">Struktur Organisasi</a>
+      <a href="#/profil/komandan">Komandan Batalyon</a>
+    </div>
+    <div class="detail" style="margin-bottom:24px" id="profil-sejarah">
       <h2 style="color:var(--hijau);margin-bottom:10px">Sejarah Singkat</h2>
       <p style="margin-bottom:16px">${esc(P.pengantar)}</p>
       <table class="tabel-profil">${L("sejarah").map(s => `<tr><th>${esc(s.tahun)}</th><td>${esc(s.teks)}</td></tr>`).join("")}</table>
@@ -223,20 +254,19 @@ function halProfil() {
         ${L("operasi").map(o => `<div class="mini" style="display:block"><span class="badge">${esc(o.tahun)}</span><h4 style="margin-top:6px">${esc(o.nama)}</h4><span class="tgl">${esc(o.keterangan)}</span></div>`).join("")}
       </div>
     </div>
-    <div class="profil-grid">
+    <div class="profil-grid" id="profil-visi-misi">
       <div class="widget"><h3>Visi</h3><p>${esc(P.visi)}</p></div>
       <div class="widget"><h3>Misi</h3>
         <ol class="misi">${L("misi").map(m => `<li>${esc(m.teks)}</li>`).join("")}</ol>
       </div>
       <div class="widget"><h3>Motto</h3><p style="font-family:Oswald;font-size:22px;color:var(--hijau)">${esc(SITE.motto)}</p></div>
     </div>
-    <div class="detail" style="margin-top:24px">
-      <h2 style="color:var(--hijau);margin-bottom:14px">Struktur Organisasi</h2>
-      <div class="grid-pintas" style="color:#fff">
-        ${L("pejabat").map(p => `<div class="pintas" style="background:var(--hijau)">${p.foto ? `<img class="foto-pejabat" src="${esc(rapikanGambar(p.foto))}" alt="${esc(p.nama)}" loading="lazy" onclick="zoom(this.src)">` : `<div class="ikon">👤</div>`}<b>${esc(p.jabatan)}</b><small>${esc(p.nama)}</small></div>`).join("")}
-      </div>
+    <div class="detail" style="margin-top:24px" id="profil-struktur">
+      <h2 style="color:var(--hijau);margin-bottom:6px">Struktur Organisasi</h2>
+      <p class="tgl" style="margin-bottom:18px">Daftar pejabat Yonif 136/Tuah Sakti</p>
+      <div class="struktur">${strukturPejabat(L("pejabat"))}</div>
     </div>
-    <div class="detail" style="margin-top:24px">
+    <div class="detail" style="margin-top:24px" id="profil-komandan">
       <h2 style="color:var(--hijau);margin-bottom:14px">Daftar Komandan Batalyon</h2>
       <table class="tabel-profil">${L("komandan").map((k, i) => `<tr><th>${i + 1}</th><td class="sel-foto">${k.foto ? `<img class="foto-kecil" src="${esc(rapikanGambar(k.foto))}" alt="${esc(k.nama)}" loading="lazy" onclick="zoom(this.src)">` : `<span class="foto-kecil kosong-foto">👤</span>`}</td><td>${esc(k.nama)}</td><td style="white-space:nowrap">${esc(k.periode)}</td></tr>`).join("")}</table>
       <p class="tgl" style="margin-top:14px">Sumber: Wikipedia, "Batalyon Infanteri 136".</p>
@@ -310,6 +340,12 @@ function render() {
   const [path, qs] = hash.replace(/^#\/?/, "").split("?");
   const params = new URLSearchParams(qs || "");
   const [seg, id] = path.split("/");
+  // Sudah di halaman Profil: cukup pindah ke bagian yang dipilih (Sejarah, Visi & Misi, dst.)
+  if (seg === "profil" && window._seg === "profil" && document.getElementById("bagian-profil")) {
+    $("#navList").classList.remove("buka");
+    keBagianProfil(id);
+    return;
+  }
   clearInterval(window._timer);
   posSlide = 0;
   let html;
@@ -325,7 +361,11 @@ function render() {
   $("#app").innerHTML = html;
   document.querySelectorAll("nav.menu a[data-r]").forEach(a => a.classList.toggle("aktif", a.dataset.r === (seg === "video" ? "galeri" : seg || "")));
   $("#navList").classList.remove("buka");
-  scrollTo({ top: 0 });
+  window._seg = seg;
+  if (seg === "profil" && id) {
+    keBagianProfil(id, true);
+    setTimeout(() => { if (window._seg === "profil" && location.hash.endsWith("/" + id)) keBagianProfil(id, true); }, 700); // foto yang baru dimuat bisa menggeser posisi
+  } else scrollTo({ top: 0 });
   if (!seg) window._timer = setInterval(() => geser(1), 5000);
 }
 // Link berita berupa alamat asli (/berita/id) agar bisa disalin & dibagikan ke WhatsApp dengan foto.
