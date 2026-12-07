@@ -47,14 +47,14 @@ const ikonSos = ([k, u]) => `<a class="ik-${k}" href="${esc(u)}" target="_blank"
 $("#sosmedAtas").innerHTML = sos.map(ikonSos).join("");
 $("#sosmedFooter").innerHTML = sos.map(ikonSos).join("");
 $("#katFooter").innerHTML = KATEGORI.map(k => `<li><a href="#/berita?kategori=${encodeURIComponent(k)}">${k}</a></li>`).join("");
-$("#tickerIsi").innerHTML = BERITA.slice(0, 5).map(b => `<a href="#/berita/${b.id}">◆ ${esc(b.judul)}</a>`).join("");
+$("#tickerIsi").innerHTML = BERITA.slice(0, 5).map(b => `<a href="/berita/${b.id}">◆ ${esc(b.judul)}</a>`).join("");
 }
 
 addEventListener("scroll", () => $("#keAtas").classList.toggle("on", scrollY > 500));
 
 // ====== Komponen ======
 const kartu = b => `
-  <a class="kartu" href="#/berita/${b.id}">
+  <a class="kartu" href="/berita/${b.id}">
     <div class="gbr"><img src="${esc(b.gambar)}" alt="" loading="lazy"><span class="badge">${esc(b.kategori)}</span></div>
     <div class="isi">
       <span class="tgl">${formatTanggal(b.tanggal)}</span>
@@ -68,7 +68,7 @@ const sidebar = () => `
     <div class="widget">
       <h3>Berita Populer</h3>
       ${BERITA.slice(0, 5).map(b => `
-        <a class="mini" href="#/berita/${b.id}">
+        <a class="mini" href="/berita/${b.id}">
           <img src="${esc(b.gambar)}" alt="" loading="lazy">
           <div><h4>${esc(b.judul)}</h4><span class="tgl">${formatTanggal(b.tanggal)}</span></div>
         </a>`).join("")}
@@ -100,7 +100,7 @@ function halBeranda() {
         <img src="${esc(b.gambar)}" alt="">
         <div class="cap"><div class="wrap">
           <span class="badge">${esc(b.kategori)}</span>
-          <h2><a href="#/berita/${b.id}">${esc(b.judul)}</a></h2>
+          <h2><a href="/berita/${b.id}">${esc(b.judul)}</a></h2>
           <span style="opacity:.8;font-size:14px">${formatTanggal(b.tanggal)}</span>
         </div></div>
       </div>`).join("")}
@@ -328,10 +328,28 @@ function render() {
   scrollTo({ top: 0 });
   if (!seg) window._timer = setInterval(() => geser(1), 5000);
 }
+// Link berita berupa alamat asli (/berita/id) agar bisa disalin & dibagikan ke WhatsApp dengan foto.
+// Klik biasa tetap berpindah halaman tanpa memuat ulang.
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest('a[href^="/berita/"]');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
+  e.preventDefault();
+  history.pushState(null, "", a.getAttribute("href"));
+  tampilkan();
+});
+// Tampilkan halaman sesuai alamat; lewati bila alamat sama dengan yang sudah tampil (hindari render ganda).
+let alamatTampil = null;
+function tampilkan() {
+  const k = location.pathname + location.hash;
+  if (k === alamatTampil) return;
+  render();
+  alamatTampil = location.pathname + location.hash;
+}
 muatData().then(() => {
   isiBagianTetap();
-  addEventListener("hashchange", render);
-  render();
+  addEventListener("hashchange", tampilkan);
+  addEventListener("popstate", tampilkan);
+  tampilkan();
 }).catch(() => { $("#app").innerHTML = `<div class="kosong">Gagal memuat data. Muat ulang halaman.</div>`; });
 
 // ====== Slider, lightbox, cari, kontak ======
