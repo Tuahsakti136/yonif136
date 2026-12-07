@@ -1,5 +1,14 @@
 {
   "aktif": true,
   "volume": 40,
-  "lagu": []
+  "lagu": [
+    {
+      "judul": "Mars Tuah Sakti",
+      "file": "/img/MARS-TUAH-SAKTI-NEW-2026-converted.mp3"
+    },
+    {
+      "judul": "Hymne Tuah Sakti",
+      "file": "/img/HYMNE-TUAH-SAKTI-NEW-2026-converted.mp3"
+    }
+  ]
 }
