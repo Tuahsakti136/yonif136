@@ -57,6 +57,24 @@ collections:
               - { name: youtubeId, label: "Video YouTube: kode video (11 huruf setelah watch?v=). Kosongkan jika video Instagram", widget: string, required: false }
               - { name: instagram, label: "Video Instagram: tempel link Reel/Post (dari Instagram: titik tiga > Salin link). Kosongkan jika video YouTube", widget: string, required: false }
 
+  - name: musik
+    label: Musik Latar
+    files:
+      - name: musik
+        label: Musik (Mars & Hymne)
+        file: konten/musik.json
+        fields:
+          - { name: aktif, label: "Putar musik di situs", widget: boolean, default: true }
+          - { name: volume, label: "Volume awal (1-100, disarankan 30-50)", widget: number, value_type: int, min: 1, max: 100, default: 40 }
+          - name: lagu
+            label: "Daftar lagu (diputar berurutan, setelah lagu terakhir mengulang dari awal)"
+            widget: list
+            add_to_top: false
+            summary: "{{fields.judul}}"
+            fields:
+              - { name: judul, label: Judul lagu, widget: string }
+              - { name: file, label: "File musik (MP3, disarankan di bawah 5 MB)", widget: file, choose_url: false }
+
   - name: profil
     label: Profil Satuan
     files:

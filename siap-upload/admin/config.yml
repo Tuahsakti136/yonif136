@@ -1,0 +1,169 @@
+# Panel admin Yonif 136/Tuah Sakti (Sveltia CMS)
+backend:
+  name: github
+  repo: Tuahsakti136/yonif136
+  branch: main
+
+locale: id
+site_url: https://yonif136tuahsakti.com
+display_url: https://yonif136tuahsakti.com
+logo_url: /logo.webp
+
+media_folder: img
+public_folder: img
+
+collections:
+  - name: berita
+    label: Berita
+    files:
+      - name: daftar-berita
+        label: Daftar Berita
+        file: konten/berita.json
+        fields:
+          - name: berita
+            label: Berita
+            label_singular: Berita
+            widget: list
+            summary: "{{fields.tanggal}} · {{fields.judul}}"
+            add_to_top: true
+            fields:
+              - { name: judul, label: Judul, widget: string }
+              - name: kategori
+                label: Kategori
+                widget: select
+                options: [Operasi, Kegiatan, Bakti Sosial, Latihan, Pendidikan, Olahraga, Pengumuman]
+                default: Kegiatan
+              - { name: tanggal, label: Tanggal, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
+              - { name: gambar, label: Foto, widget: image }
+              - { name: keteranganFoto, label: "Keterangan foto (tulisan kecil di bawah foto; kosongkan = pakai judul)", widget: string, required: false }
+              - { name: ringkasan, label: Ringkasan (1-2 kalimat), widget: text }
+              - { name: isi, label: Isi berita (pisahkan paragraf dengan baris kosong), widget: text }
+
+  - name: video
+    label: Video
+    files:
+      - name: daftar-video
+        label: Daftar Video (YouTube dan Instagram)
+        file: konten/video.json
+        fields:
+          - name: video
+            label: Video
+            label_singular: Video
+            widget: list
+            summary: "{{fields.judul}}"
+            add_to_top: true
+            fields:
+              - { name: judul, label: Judul, widget: string }
+              - { name: youtubeId, label: "Video YouTube: kode video (11 huruf setelah watch?v=). Kosongkan jika video Instagram", widget: string, required: false }
+              - { name: instagram, label: "Video Instagram: tempel link Reel/Post (dari Instagram: titik tiga > Salin link). Kosongkan jika video YouTube", widget: string, required: false }
+
+  - name: musik
+    label: Musik Latar
+    files:
+      - name: musik
+        label: Musik (Mars & Hymne)
+        file: konten/musik.json
+        fields:
+          - { name: aktif, label: "Putar musik di situs", widget: boolean, default: true }
+          - { name: volume, label: "Volume awal (1-100, disarankan 30-50)", widget: number, value_type: int, min: 1, max: 100, default: 40 }
+          - name: lagu
+            label: "Daftar lagu (diputar berurutan, setelah lagu terakhir mengulang dari awal)"
+            widget: list
+            add_to_top: false
+            summary: "{{fields.judul}}"
+            fields:
+              - { name: judul, label: Judul lagu, widget: string }
+              - { name: file, label: "File musik (MP3, disarankan di bawah 5 MB)", widget: file, choose_url: false }
+
+  - name: profil
+    label: Profil Satuan
+    files:
+      - name: profil
+        label: Profil, Visi Misi, Pejabat
+        file: konten/profil.json
+        fields:
+          - { name: pengantar, label: Pengantar Sejarah, widget: text }
+          - { name: visi, label: Visi, widget: text }
+          - name: misi
+            label: Misi
+            widget: list
+            fields: [{ name: teks, label: Misi, widget: text }]
+          - name: sejarah
+            label: Sejarah
+            widget: list
+            summary: "{{fields.tahun}}"
+            fields:
+              - { name: tahun, label: Tahun, widget: string }
+              - { name: teks, label: Peristiwa, widget: text }
+          - name: fakta
+            label: Data Satuan
+            widget: list
+            summary: "{{fields.label}}: {{fields.nilai}}"
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: nilai, label: Isi, widget: string }
+          - name: operasi
+            label: Penugasan Operasi
+            widget: list
+            summary: "{{fields.tahun}} · {{fields.nama}}"
+            fields:
+              - { name: tahun, label: Tahun, widget: string }
+              - { name: nama, label: Nama Satgas, widget: string }
+              - { name: keterangan, label: Keterangan, widget: string }
+          - name: pejabat
+            label: Struktur Organisasi (Pejabat)
+            widget: list
+            summary: "{{fields.jabatan}}: {{fields.nama}}"
+            fields:
+              - { name: jabatan, label: "Jabatan (susunan di situs mengikuti kata awal: Danyon di atas, lalu Wadan, lalu Pasi, lalu Danki/Dankipan/lainnya)", widget: string }
+              - { name: nama, label: Nama & Pangkat, widget: string }
+              - { name: foto, label: Foto (opsional), widget: image, required: false }
+          - name: komandan
+            label: Daftar Komandan Batalyon
+            widget: list
+            summary: "{{fields.periode}} · {{fields.nama}}"
+            fields:
+              - { name: nama, label: Nama & Pangkat, widget: string }
+              - { name: periode, label: Periode, widget: string }
+              - { name: foto, label: Foto (opsional), widget: image, required: false }
+
+  - name: pengaturan
+    label: Kontak & Pengaturan
+    files:
+      - name: situs
+        label: Nama, Alamat, Kontak, Sosmed
+        file: konten/situs.json
+        fields:
+          - { name: nama, label: Nama Satuan, widget: string }
+          - { name: tagline, label: Tulisan di bawah nama, widget: string }
+          - { name: motto, label: Motto, widget: string }
+          - name: headerGambar
+            label: "Gambar latar header (tampil samar; lebih dari 1 = berganti otomatis)"
+            label_singular: Gambar
+            widget: list
+            required: false
+            fields: [{ name: gambar, label: Gambar, widget: image }]
+          - { name: alamat, label: Alamat, widget: text }
+          - { name: telepon, label: Telepon, widget: string }
+          - { name: email, label: Email, widget: string }
+          - name: sosmed
+            label: Media Sosial (link lengkap, kosongkan jika tidak ada)
+            widget: object
+            fields:
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: youtube, label: YouTube, widget: string, required: false }
+              - { name: facebook, label: Facebook, widget: string, required: false }
+              - { name: x, label: X (Twitter), widget: string, required: false }
+              - { name: tiktok, label: TikTok, widget: string, required: false }
+              - { name: whatsapp, label: WhatsApp Channel, widget: string, required: false }
+      - name: dokumen
+        label: Dokumen Informasi Publik
+        file: konten/dokumen.json
+        fields:
+          - name: dokumen
+            label: Dokumen
+            widget: list
+            required: false
+            fields:
+              - { name: judul, label: Judul Dokumen, widget: string }
+              - { name: file, label: File (PDF), widget: file }

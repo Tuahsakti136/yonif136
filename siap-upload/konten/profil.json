@@ -1,0 +1,248 @@
+{
+  "pengantar": "YONIF 136/TUAH SAKTI merupakan satuan infanteri di wilayah perbatasan Selat Malaka dan Laut Natuna Utara, dengan kemampuan bertempur di darat maupun laut.",
+  "visi": "Melaksanakan pembinaan satuan sehingga terwujud Yonif 136/Tuah Sakti yang solid, profesional, modern, adaptif, tangguh, berwawasan kebangsaan dan dicintai rakyat serta mampu menjaga kedaulatan NKRI khususnya di wilayah Kepulauan Riau.",
+  "misi": [
+    {
+      "teks": "Membentuk mental kejuangan prajurit yang tangguh dalam menghadapi setiap pelaksanaan tugas."
+    },
+    {
+      "teks": "Memelihara dan meningkatkan kemampuan fisik, teknik dan taktik bertempur prajurit di segala medan dan cuaca."
+    },
+    {
+      "teks": "Melatihkan keterampilan teknik dan taktik kemiliteran sesuai dinamika di daerah penugasan."
+    },
+    {
+      "teks": "Memperkuat kemanunggalan TNI dan rakyat baik di lingkungan satuan maupun di daerah operasi."
+    }
+  ],
+  "sejarah": [
+    {
+      "tahun": "2004",
+      "teks": "Dibentuk pada 29 November 2004 dengan nama Batalyon Infanteri 134/Tuah Sakti, menyusul berdirinya Provinsi Kepulauan Riau. Tunggul batalyon diserahkan Kasad Jenderal TNI Ryamizard Ryacudu pada 20 Desember 2004."
+    },
+    {
+      "tahun": "2015",
+      "teks": "Menjalani latihan kualifikasi Raider di Pusdiklatpassus Batujajar dan dilantik sebagai pasukan Raider pada 5 Maret 2015 di Cilacap."
+    },
+    {
+      "tahun": "2016",
+      "teks": "Berganti nama menjadi Batalyon Infanteri Raider Khusus 136/Tuah Sakti (24 Februari 2016)."
+    },
+    {
+      "tahun": "2023",
+      "teks": "Berganti nama menjadi Yonif 136/Tuah Sakti."
+    },
+    {
+      "tahun": "2025",
+      "teks": "Organisasi diubah menjadi Yonif Khusus (Februari) dan kodal beralih dari Kodam I/Bukit Barisan ke Kodam XIX/Tuanku Tambusai (29 Agustus)."
+    },
+    {
+      "tahun": "2026",
+      "teks": "Kodal beralih ke Kodam XXV/Sultan Mahmud Riayat Syah (17 Oktober 2026)."
+    }
+  ],
+  "fakta": [
+    {
+      "label": "Dibentuk",
+      "nilai": "29 November 2004"
+    },
+    {
+      "label": "Cabang",
+      "nilai": "Infanteri"
+    },
+    {
+      "label": "Tipe",
+      "nilai": "Satuan Tempur"
+    },
+    {
+      "label": "Peran",
+      "nilai": "Prajurit Kepulauan"
+    },
+    {
+      "label": "Bagian dari",
+      "nilai": "Kodam XXV/Sultan Mahmud Riayat Syah"
+    },
+    {
+      "label": "Markas",
+      "nilai": "Batam, Kepulauan Riau"
+    },
+    {
+      "label": "Julukan",
+      "nilai": "Ksatria Hang Tuah"
+    },
+    {
+      "label": "Baret",
+      "nilai": "Hijau Lumut"
+    },
+    {
+      "label": "Maskot",
+      "nilai": "Keris Melayu Hang Tuah"
+    }
+  ],
+  "operasi": [
+    {
+      "tahun": "2019-2020",
+      "nama": "Satgas Pam Rahwan Maluku",
+      "keterangan": "500 personel, dipimpin Letkol Inf Hasbul Hayiek Lubis"
+    },
+    {
+      "tahun": "2022–2023",
+      "nama": "Satgas Satuan Organik Papua Barat & Papua Barat Daya",
+      "keterangan": "400 personel, dipimpin Letkol Inf Andi Ariyanto, S.I.P."
+    },
+    {
+      "tahun": "2026–2027",
+      "nama": "Satgas Pamtas RI–PNG Sektor Puncak Jaya, Papua Tengah",
+      "keterangan": "450 personel, dipimpin Letkol Inf Yudi Satria Prabowo, S.H., M.I.P."
+    }
+  ],
+  "pejabat": [
+    {
+      "jabatan": "Danyonif",
+      "nama": "Letkol Inf Yudi Satria Prabowo, S.H., M.I.P.",
+      "foto": "/img/LETKOL INF YUDI PDH MERAH WEB.jpg"
+    },
+    {
+      "jabatan": "Wadanyonif",
+      "nama": "Mayor Inf Erwin Nugraha, S.T.Han., M.I.P.",
+      "foto": "/img/MAYOR INF ERWIN NUGRAHA PDH MERAH WEB.jpg"
+    },
+    {
+      "jabatan": "Pasi Intel",
+      "nama": "Kapten Inf Dwi Ramadhan Damanik, S.Tr.Han",
+      "foto": "/img/KPT INF DAMANIK PDH WEB.jpg"
+    },
+    {
+      "jabatan": "Pasi Ops",
+      "nama": "-",
+      "foto": ""
+    },
+    {
+      "jabatan": "Pasi Pers",
+      "nama": "Kapten Inf Aul Adithiya Prabowo, S.Tr.(Han)",
+      "foto": "/img/KPT INF AUL PDH WEB.jpg"
+    },
+    {
+      "jabatan": "Pasi Log",
+      "nama": "-",
+      "foto": ""
+    },
+    {
+      "jabatan": "Dankima (Macan)",
+      "nama": "Kapten Inf Sumarlin",
+      "foto": "/img/KPT SUMARLIN MERAH WEB.jpg"
+    },
+    {
+      "jabatan": "Dankipan A (Elang)",
+      "nama": "Kapten Inf Akhmad Sultoni Yahya, S.Tr.(Han)",
+      "foto": "/img/KPT SULTONI PDH MERAH WEB.jpg"
+    },
+    {
+      "jabatan": "Dankipan B (Badak)",
+      "nama": "-",
+      "foto": ""
+    },
+    {
+      "jabatan": "Dankipan C (Singa)",
+      "nama": "Kapten Inf Dwi Luhur Setiawan Putra, S.Tr.(Han)",
+      "foto": "/img/KPT INF DWI LUHUR MERAH WEB.jpg"
+    },
+    {
+      "jabatan": "Dankibant (Banteng)",
+      "nama": "Kapten Inf Bentar Yoga Pratama, S.Tr.(Han)",
+      "foto": "/img/KPT INF BENTAR MERAH WEB.jpg"
+    }
+  ],
+  "komandan": [
+    {
+      "nama": "Mayor Inf Joko Purwo Putranto",
+      "periode": "2004–2006",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 1 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Septinus Eduard Ginting",
+      "periode": "2006–2007",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 2 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Herianto Syahputra, S.Ip., M.Si.",
+      "periode": "2007–2009",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 3 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Jimmy Watuseke",
+      "periode": "2009–2011",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 4 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Puguh Binawanto",
+      "periode": "2011–2012",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 5 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Hendra Heryana",
+      "periode": "2012–2013",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 6 WEB.jpg"
+    },
+    {
+      "nama": "Mayor Inf Persada Alam",
+      "periode": "2012–2013",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 7 WEB.jpg"
+    },
+    {
+      "nama": "Mayor Inf Abdul Razak Rangkuti",
+      "periode": "2013–2014",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 8 WEB.jpg"
+    },
+    {
+      "nama": "Mayor Inf Johan Antony Pandapotan Marpaung",
+      "periode": "2014–2015",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 9 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Ucu Yustiana, S.I.P",
+      "periode": "2015–2016",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 10 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Tommy Anderson, MPICT.",
+      "periode": "2016",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 11 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Santoso",
+      "periode": "2016–2018",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 12 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Hasbul Hasyiek Lubis",
+      "periode": "2018–2020",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 13 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Dodiek Wardoyo, S.AP., M.I.Pol.",
+      "periode": "2020–2021",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 14 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Andi Ariyanto, S.I.P",
+      "periode": "2021–2023",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 15 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Gede Agus Dian Pringgana, S.Sos., M.M.A.S., M.Han.",
+      "periode": "2023–2024",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 16 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Bayu Hanuranto Wicaksono, S.Hub.Int., M.H.I.",
+      "periode": "2024–2025",
+      "foto": "/img/FOTO SERAMBI KEHORMATAN DANYON 215 x 150 mm TS 17 WEB.jpg"
+    },
+    {
+      "nama": "Letkol Inf Yudi Satria Prabowo, S.H., M.I.P.",
+      "periode": "2025–sekarang",
+      "foto": "/img/LETKOL INF YUDI PDU I WEB.jpg"
+    }
+  ]
+}

@@ -129,6 +129,17 @@ section { padding: 48px 0; }
 .tabel-profil tr:has(.sel-foto) > * { vertical-align: middle; }
 .foto-kecil { width: 40px; height: 50px; object-fit: cover; border-radius: 4px; border: 1px solid var(--emas); display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
 .foto-kecil.kosong-foto { background: #eef0e8; color: #9aa08c; font-size: 20px; cursor: default; }
+/* Pemutar musik latar (kiri bawah) */
+.musik { position: fixed; left: 16px; bottom: 18px; z-index: 60; display: flex; align-items: center; gap: 4px; background: var(--hijau); color: var(--emas-2); border: 2px solid var(--emas); border-radius: 30px; padding: 3px; box-shadow: 0 4px 12px rgba(0,0,0,.35); max-width: calc(100vw - 92px); }
+.musik button { width: 38px; height: 38px; flex: none; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: .2s; }
+.musik button:hover { background: var(--emas); color: var(--hijau); }
+.musik .musik-judul { font-size: 12.5px; font-weight: 600; color: #fff; padding: 0 8px 0 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 190px; }
+.musik .musik-judul:empty { display: none; }
+.musik.mati { background: #3b3f33; border-color: #7a7f70; color: #b8bcae; }
+.musik.menunggu .musik-btn { animation: musikDenyut 1.6s infinite; }
+@keyframes musikDenyut { 0% { box-shadow: 0 0 0 0 rgba(214,170,40,.7); } 70% { box-shadow: 0 0 0 10px rgba(214,170,40,0); } 100% { box-shadow: 0 0 0 0 rgba(214,170,40,0); } }
+@media (max-width: 560px) { .musik .musik-judul { max-width: 120px; font-size: 11.5px; } }
+
 /* Halaman Profil: sheet menu dan susunan pejabat bertingkat */
 [id^="profil-"] { scroll-margin-top: 70px; }
 .sub-profil { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
