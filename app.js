@@ -268,9 +268,7 @@ function halProfil() {
     </div>
     <div class="detail" style="margin-top:24px" id="profil-komandan">
       <h2 style="color:var(--hijau);margin-bottom:14px">Daftar Komandan Batalyon</h2>
-      <table class="tabel-profil">${L("komandan").map((k, i) => `<tr><th>${i + 1}</th><td class="sel-foto">${k.foto ? `<img class="foto-kecil" src="${esc(rapikanGambar(k.foto))}" alt="${esc(k.nama)}" loading="lazy" onclick="zoom(this.src)">` : `<span class="foto-kecil kosong-foto">👤</span>`}</td><td>${esc(k.nama)}</td><td style="white-space:nowrap">${esc(k.periode)}</td></tr>`).join("")}</table>
-      <p class="tgl" style="margin-top:14px">Sumber: Wikipedia, "Batalyon Infanteri 136".</p>
-    </div>
+      <table class="tabel-profil">${L("komandan").map((k, i) => `<tr><th>${i + 1}</th><td class="sel-foto">${k.foto ? `<img class="foto-kecil" src="${esc(rapikanGambar(k.foto))}" alt="${esc(k.nama)}" loading="lazy" onclick="zoom(this.src)">` : `<span class="foto-kecil kosong-foto">👤</span>`}</td><td>${esc(k.nama)}</td><td style="white-space:nowrap">${esc(k.periode)}</td></tr>`).join("")}</table>    </div>
   </div></section>`;
 }
 
