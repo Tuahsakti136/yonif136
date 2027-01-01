@@ -359,7 +359,8 @@ function render() {
   else if (seg === "kontak") html = halKontak();
   else html = `<div class="kosong">Halaman tidak ditemukan.</div>`;
   $("#app").innerHTML = html;
-  document.querySelectorAll("nav.menu a[data-r]").forEach(a => a.classList.toggle("aktif", a.dataset.r === (seg === "video" ? "galeri" : seg || "")));
+  document.body.classList.toggle("beranda", !seg);
+  document.querySelectorAll("nav.menu a[data-r], .nav-bawah a").forEach(a => a.classList.toggle("aktif", a.dataset.r === (seg === "video" ? "galeri" : seg || "")));
   $("#navList").classList.remove("buka");
   window._seg = seg;
   if (seg === "profil" && id) {

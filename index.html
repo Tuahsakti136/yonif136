@@ -21,30 +21,10 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="topbar">
-    <div class="wrap">
-      <span class="waktu"><span class="tanggal" id="hariIni"></span><span class="jam" id="jam"></span></span>
-      <span class="sos" id="sosmedAtas"></span>
-    </div>
-  </div>
-
-  <header class="utama">
-    <div class="wrap">
-      <img class="logo" src="logo.webp" alt="Logo Yonif 136/Tuah Sakti" />
-      <a href="#/" class="brand">
-        <h1 id="namaSitus"></h1>
-        <p id="taglineSitus"></p>
-      </a>
-      <form class="cari" onsubmit="cari(event)">
-        <input id="qCari" type="search" placeholder="Cari berita..." />
-        <button type="submit">Cari</button>
-      </form>
-    </div>
-  </header>
-
   <nav class="menu">
     <div class="wrap">
-      <button class="burger" onclick="document.getElementById('navList').classList.toggle('buka')" aria-label="Menu">☰</button>
+      <a href="#/" class="merek"><img src="logo.webp" alt="Logo Yonif 136/Tuah Sakti" /><span><b>YONIF 136/TUAH SAKTI</b><small>SETIA, DISIPLIN, GAGAH BERANI</small></span></a>
+      <button class="burger" onclick="document.getElementById('navList').classList.toggle('buka')" aria-label="Menu">&#9776;</button>
       <ul id="navList">
         <li><a href="#/" data-r="">Beranda</a></li>
         <li><a href="#/profil" data-r="profil">Profil ▾</a>
@@ -65,8 +45,35 @@
         <li><a href="#/informasi" data-r="informasi">Informasi Publik</a></li>
         <li><a href="#/kontak" data-r="kontak">Kontak</a></li>
       </ul>
+      <a class="btn-kontak" href="#/kontak">Hubungi Kami</a>
     </div>
   </nav>
+
+  <header class="utama">
+    <div class="wrap">
+      <span class="lencana">Batalyon Infanteri</span>
+      <h1 id="namaSitus"></h1>
+      <p class="semboyan" id="taglineSitus"></p>
+      <p class="uraian">Satuan infanteri di wilayah perbatasan Selat Malaka dan Laut Natuna Utara.</p>
+      <a class="btn-jelajah" href="#/berita">Jelajahi Kegiatan Kami &rarr;</a>
+      <form class="cari" onsubmit="cari(event)">
+        <input id="qCari" type="search" placeholder="Cari berita..." />
+        <button type="submit">Cari</button>
+      </form>
+      <div class="info-muka">
+        <span class="waktu"><span class="tanggal" id="hariIni"></span> &middot; <span class="jam" id="jam"></span></span>
+        <span class="sos-ikon" id="sosmedAtas"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-bawah">
+    <a href="#/" data-r="">&#127968;<span>Beranda</span></a>
+    <a href="#/profil" data-r="profil">&#127894;<span>Profil</span></a>
+    <a href="#/berita" data-r="berita">&#128240;<span>Berita</span></a>
+    <a href="#/galeri" data-r="galeri">&#128247;<span>Galeri</span></a>
+    <a href="#/kontak" data-r="kontak">&#9993;<span>Kontak</span></a>
+  </div>
 
   <div class="ticker">
     <div class="wrap">

@@ -251,3 +251,56 @@ footer a:hover { color: var(--emas-2); }
   .tabel-profil th, .tabel-profil td { padding-left: 4px; padding-right: 4px; }
   .tabel-profil td.sel-bintang { font-size: 13px; }
 }
+
+/* ===== Tampilan muka: menu gelap + layar pembuka penuh ===== */
+nav.menu { background: var(--hijau); border-top: 0; border-bottom: 3px solid var(--emas); }
+nav.menu .wrap { min-height: 72px; gap: 12px; }
+.merek { display: flex; align-items: center; gap: 10px; color: #fff; flex: none; }
+nav.menu a.merek { padding: 0; text-transform: none; background: none; }
+.merek img { width: 40px; height: 48px; object-fit: contain; }
+.merek b { display: block; font-family: "Oswald", sans-serif; font-size: 19px; line-height: 1.1; color: #fff; }
+.merek small { display: block; font-size: 11px; letter-spacing: 2px; color: #cfd3c4; }
+nav.menu #navList { margin: 0 auto; }
+nav.menu a { text-transform: none; letter-spacing: 0; padding: 10px 12px; }
+nav.menu a:hover, nav.menu a.aktif { background: var(--hijau-2); }
+nav.menu li ul { background: var(--hijau-2); border-radius: 0 0 8px 8px; }
+nav.menu a.btn-kontak { border: 1px solid var(--emas); color: var(--emas-2); border-radius: 6px; text-transform: uppercase; font-size: 13px; flex: none; }
+nav.menu a.btn-kontak:hover { background: var(--emas); color: var(--hijau); }
+header.utama { display: none; background: var(--hijau); text-align: center; }
+body.beranda header.utama { display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 72px); }
+.header-latar img { filter: none; }
+.header-latar::after { background: linear-gradient(rgba(36,48,22,.82), rgba(62,82,38,.78)); }
+header.utama .wrap { flex-direction: column; gap: 16px; padding: 40px 16px; width: 100%; }
+.lencana { border: 1px solid var(--emas); color: var(--emas-2); border-radius: 99px; padding: 5px 18px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+header.utama h1 { font-size: clamp(32px, 6vw, 62px); line-height: 1.1; text-shadow: 0 0 22px rgba(227,191,69,.45); }
+.semboyan { font-family: "Oswald", sans-serif; font-size: clamp(24px, 4.5vw, 44px); line-height: 1.15; color: var(--emas-2); text-shadow: 0 0 22px rgba(227,191,69,.5); }
+.uraian { max-width: 620px; font-size: 17px; opacity: .92; }
+.btn-jelajah { background: var(--emas); color: var(--hijau); font-weight: 700; padding: 13px 28px; border-radius: 8px; text-transform: uppercase; font-size: 14px; }
+header.utama .cari { margin: 0; }
+.info-muka { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 13px; opacity: .9; }
+body.beranda #app .hero { height: 420px; }
+.nav-bawah { display: none; }
+@media (max-width: 900px) {
+  nav.menu .wrap { flex-wrap: wrap; justify-content: space-between; }
+  nav.menu a.btn-kontak { display: none; }
+  nav.menu #navList { margin: 0; }
+}
+@media (max-width: 760px) {
+  body { padding-bottom: 62px; }
+  body.beranda header.utama { min-height: calc(100vh - 134px); }
+  .nav-bawah { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--hijau); border-top: 1px solid rgba(255,255,255,.1); }
+  .nav-bawah a { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 8px 0 6px; font-size: 18px; color: #cfd3c4; }
+  .nav-bawah a span { font-size: 11px; font-weight: 600; }
+  .nav-bawah a.aktif { color: var(--emas-2); }
+  .musik { bottom: 74px !important; }
+  .ke-atas { bottom: 74px !important; }
+  .uraian { font-size: 15px; }
+  body.beranda #app .hero { height: 340px; }
+}nav.menu a.merek { display: flex; }
+body header.utama .cari { display: flex; width: auto; margin: 0; }
+@media (max-width: 560px) { header.utama .cari input { width: 220px; } }
+@media (max-width: 900px) { nav.menu .wrap { flex-direction: row; } nav.menu #navList { flex-basis: 100%; } nav.menu .burger { margin-left: auto; } }
+nav.menu a.merek { background: none; }
+.merek b { color: var(--emas-2); }
+@media (max-width: 1100px) and (min-width: 901px) { .merek small { display: none; } nav.menu a { padding: 10px 7px; font-size: 13px; } }
+@media (max-width: 420px) { .merek b { font-size: 16px; } .merek small { font-size: 9.5px; letter-spacing: 1px; } }
