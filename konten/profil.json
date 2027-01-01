@@ -100,57 +100,68 @@
     {
       "jabatan": "Danyonif",
       "nama": "Letkol Inf Yudi Satria Prabowo, S.H., M.I.P.",
-      "foto": "/img/LETKOL INF YUDI PDH MERAH WEB.jpg"
+      "foto": "/img/LETKOL INF YUDI PDH MERAH WEB.jpg",
+      "logo": ""
     },
     {
       "jabatan": "Wadanyonif",
       "nama": "Mayor Inf Erwin Nugraha, S.T.Han., M.I.P.",
-      "foto": "/img/MAYOR INF ERWIN NUGRAHA PDH MERAH WEB.jpg"
+      "foto": "/img/MAYOR INF ERWIN NUGRAHA PDH MERAH WEB.jpg",
+      "logo": ""
     },
     {
       "jabatan": "Pasi Intel",
       "nama": "Kapten Inf Dwi Ramadhan Damanik, S.Tr.Han",
-      "foto": "/img/KPT INF DAMANIK PDH WEB.jpg"
+      "foto": "/img/KPT INF DAMANIK PDH WEB.jpg",
+      "logo": ""
     },
     {
       "jabatan": "Pasi Ops",
       "nama": "-",
-      "foto": ""
+      "foto": "",
+      "logo": ""
     },
     {
       "jabatan": "Pasi Pers",
       "nama": "Kapten Inf Aul Adithiya Prabowo, S.Tr.(Han)",
-      "foto": "/img/KPT INF AUL PDH WEB.jpg"
+      "foto": "/img/KPT INF AUL PDH WEB.jpg",
+      "logo": ""
     },
     {
       "jabatan": "Pasi Log",
       "nama": "-",
-      "foto": ""
+      "foto": "",
+      "logo": ""
     },
     {
       "jabatan": "Dankima (Macan)",
       "nama": "Kapten Inf Sumarlin",
-      "foto": "/img/KPT SUMARLIN MERAH WEB.jpg"
+      "foto": "/img/KPT SUMARLIN MERAH WEB.jpg",
+      "logo": "/img/LOGO KIMA 2026.png"
     },
     {
       "jabatan": "Dankipan A (Elang)",
       "nama": "Kapten Inf Akhmad Sultoni Yahya, S.Tr.(Han)",
-      "foto": "/img/KPT SULTONI PDH MERAH WEB.jpg"
+      "foto": "/img/KPT SULTONI PDH MERAH WEB.jpg",
+      "logo": "/img/LOGO KIPAN A 2026.png"
     },
     {
       "jabatan": "Dankipan B (Badak)",
       "nama": "-",
-      "foto": ""
+      "foto": "",
+      "logo": "/img/LOGO KIPAN B 2026.png"
     },
     {
       "jabatan": "Dankipan C (Singa)",
       "nama": "Kapten Inf Dwi Luhur Setiawan Putra, S.Tr.(Han)",
-      "foto": "/img/KPT INF DWI LUHUR MERAH WEB.jpg"
+      "foto": "/img/KPT INF DWI LUHUR MERAH WEB.jpg",
+      "logo": "/img/LOGO KIPAN C 2026.png"
     },
     {
       "jabatan": "Dankibant (Banteng)",
       "nama": "Kapten Inf Bentar Yoga Pratama, S.Tr.(Han)",
-      "foto": "/img/KPT INF BENTAR MERAH WEB.jpg"
+      "foto": "/img/KPT INF BENTAR MERAH WEB.jpg",
+      "logo": "/img/LOGO KIBANT 2026.png"
     }
   ],
   "komandan": [
