@@ -342,3 +342,5 @@ body.kontras .cari button, body.kontras .btn-jelajah, body.kontras .alat-tombol 
 .cuaca-medan b { text-transform: uppercase; }
 .cuaca-catatan { font-size: 11px; opacity: .7; margin-top: 6px; }
 .cuaca-tutup { display: block; margin: 14px 0 0 auto; background: rgba(0,0,0,.25); color: #fff; border: 1px solid rgba(255,255,255,.2); border-radius: 8px; padding: 8px 20px; font-weight: 700; cursor: pointer; }
+/* Mode kontras: semua judul harus terang di latar hitam */
+body.kontras #app h1, body.kontras #app h2, body.kontras #app h3, body.kontras .tabel-profil th, body.kontras .sub-profil a, body.kontras #app [style*="color:var(--hijau)"] { color: var(--emas-2) !important; }
