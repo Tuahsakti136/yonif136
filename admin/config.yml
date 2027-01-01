@@ -126,6 +126,7 @@ collections:
             fields:
               - { name: nama, label: Nama & Pangkat, widget: string }
               - { name: periode, label: Periode, widget: string }
+              - { name: bintang, label: "Bintang (isi 1-4 jika sekarang Perwira Tinggi, selain itu kosongkan)", widget: number, value_type: int, min: 0, max: 4, required: false }
               - { name: foto, label: Foto (opsional), widget: image, required: false }
 
   - name: pengaturan
