@@ -214,9 +214,11 @@ const tingkatPejabat = j => {
   if (/^(pasi|kasi|kaur)/.test(j)) return 3;
   return 4;
 };
-const kartuPejabat = p => `<div class="pj">${p.foto
+const kartuPejabat = p => `<div class="pj"><div class="pj-bingkai">${p.foto
   ? `<img class="pj-foto" src="${esc(rapikanGambar(p.foto))}" alt="${esc(p.nama)}" loading="lazy" onclick="zoom(this.src)">`
-  : `<div class="pj-foto kosong">👤</div>`}<b>${esc(p.nama)}</b><small>${esc(p.jabatan)}</small></div>`;
+  : `<div class="pj-foto kosong">👤</div>`}${p.logo
+  ? `<img class="pj-logo" src="${esc(rapikanGambar(p.logo))}" alt="Logo ${esc(p.jabatan)}" loading="lazy">`
+  : ""}</div><b>${esc(p.nama)}</b><small>${esc(p.jabatan)}</small></div>`;
 function strukturPejabat(daftar) {
   const ukuran = { 1: "besar", 2: "sedang", 3: "kecil", 4: "kecil" };
   return [1, 2, 3, 4].map(t => {
