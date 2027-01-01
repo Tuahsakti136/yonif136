@@ -304,3 +304,41 @@ nav.menu a.merek { background: none; }
 .merek b { color: var(--emas-2); }
 @media (max-width: 1100px) and (min-width: 901px) { .merek small { display: none; } nav.menu a { padding: 10px 7px; font-size: 13px; } }
 @media (max-width: 420px) { .merek b { font-size: 16px; } .merek small { font-size: 9.5px; letter-spacing: 1px; } }
+
+/* ===== Menu cepat (pop up) ===== */
+.ke-atas { display: none !important; }
+.alat { position: fixed; right: 16px; bottom: 18px; z-index: 70; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.alat-tombol { width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--emas); color: var(--hijau); font-size: 24px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.alat-daftar { display: none; flex-direction: column; align-items: flex-end; gap: 10px; }
+.alat.buka .alat-daftar { display: flex; }
+.alat-daftar > * { display: flex; align-items: center; gap: 12px; background: var(--hijau); color: #fff; border: 1px solid rgba(227,191,69,.45); border-radius: 12px; padding: 8px 8px 8px 16px; font: 600 13px "Inter", sans-serif; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+.alat-daftar > [hidden] { display: none; }
+.alat-daftar > *:hover { background: var(--hijau-2); }
+.alat-daftar i { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--emas); color: var(--emas-2); display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 16px; }
+body.kontras { --latar: #000; --putih: #111; --teks: #fff; --abu: #e6e6e6; --garis: #888; --hijau: #000; --hijau-2: #1a1a1a; --hijau-3: #ffe066; --emas: #ffd400; --emas-2: #ffe866; }
+body.kontras .header-latar img { filter: brightness(.35); }
+body.kontras .judul-seksi h2, body.kontras .tabel-profil th, body.kontras h2 { color: var(--emas-2) !important; }
+body.kontras .cari button, body.kontras .btn-jelajah, body.kontras .alat-tombol { color: #000; }
+@media (max-width: 760px) { .alat { bottom: 74px; } }
+/* ===== Jendela cuaca ===== */
+.cuaca { position: fixed; inset: 0; z-index: 90; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,.75); }
+.cuaca.on { display: flex; }
+.cuaca-isi { position: relative; width: 100%; max-width: 440px; max-height: 92vh; overflow: auto; background: var(--hijau); color: #fff; border: 1px solid rgba(227,191,69,.45); border-radius: 16px; padding: 22px; }
+.cuaca-x { position: absolute; top: 12px; right: 14px; background: none; border: 0; color: #cfd3c4; font-size: 20px; cursor: pointer; }
+.cuaca-tag { display: inline-block; border: 1px solid var(--emas); color: var(--emas-2); border-radius: 6px; padding: 2px 10px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.cuaca-isi h3 { font-size: 20px; margin-top: 8px; }
+.cuaca-lokasi { color: #cfd3c4; font-size: 14px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.15); margin-bottom: 14px; }
+.cuaca-utama { display: flex; align-items: center; gap: 14px; background: rgba(0,0,0,.2); border-radius: 10px; padding: 14px; }
+.cuaca-ikon { font-size: 40px; }
+.cuaca-utama b { display: block; font-size: 32px; line-height: 1.1; }
+.cuaca-utama em { font-style: normal; color: var(--emas-2); font-weight: 600; font-size: 14px; }
+.cuaca-utama small { margin-left: auto; text-align: right; color: #cfd3c4; }
+.cuaca-tiga { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0; text-align: center; }
+.cuaca-tiga div { background: rgba(0,0,0,.2); border-radius: 10px; padding: 10px 4px; }
+.cuaca-tiga small { display: block; color: #cfd3c4; font-size: 11px; }
+.cuaca-medan { border-radius: 10px; border: 1px solid #6fbf73; background: rgba(111,191,115,.14); padding: 12px 14px; font-size: 13px; }
+.cuaca-medan.basah { border-color: var(--emas-2); background: rgba(227,191,69,.14); }
+.cuaca-medan.waspada { border-color: #ff7a6b; background: rgba(255,122,107,.18); }
+.cuaca-medan b { text-transform: uppercase; }
+.cuaca-catatan { font-size: 11px; opacity: .7; margin-top: 6px; }
+.cuaca-tutup { display: block; margin: 14px 0 0 auto; background: rgba(0,0,0,.25); color: #fff; border: 1px solid rgba(255,255,255,.2); border-radius: 8px; padding: 8px 20px; font-weight: 700; cursor: pointer; }
