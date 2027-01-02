@@ -344,3 +344,10 @@ body.kontras .cari button, body.kontras .btn-jelajah, body.kontras .alat-tombol 
 .cuaca-tutup { display: block; margin: 14px 0 0 auto; background: rgba(0,0,0,.25); color: #fff; border: 1px solid rgba(255,255,255,.2); border-radius: 8px; padding: 8px 20px; font-weight: 700; cursor: pointer; }
 /* Mode kontras: semua judul harus terang di latar hitam */
 body.kontras #app h1, body.kontras #app h2, body.kontras #app h3, body.kontras .tabel-profil th, body.kontras .sub-profil a, body.kontras #app [style*="color:var(--hijau)"] { color: var(--emas-2) !important; }
+
+/* ===== Video latar layar depan ===== */
+.header-latar { overflow: hidden; }
+.video-latar { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.3); opacity: 0; transition: opacity .8s; z-index: 0; }
+.video-latar.on { opacity: 1; }
+.header-latar::after { z-index: 1; }
+body.kontras .video-latar { filter: brightness(.35); }
